@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/notepad/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>记事本</title>
+    <script type="module" crossorigin src="/notepad/assets/index-H1tPv3jn.js"></script>
+    <link rel="stylesheet" crossorigin href="/notepad/assets/index-DmmNUxcx.css">
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <button id="btn-new" class="btn-new" title="新建笔记">+ 新建笔记</button>
+        <div id="note-list" class="note-list"></div>
+      </aside>
+      <main class="editor-area">
+        <div id="editor-empty" class="editor-empty">选择或新建一篇笔记开始写作</div>
+       <div id="editor-active" class="editor-active" style="display:none">
+          <div class="editor-toolbar">
+            <input type="datetime-local" id="note-time" class="note-time" title="设置笔记时间" />
+          </div>
+          <textarea id="editor" placeholder="开始写点什么…"></textarea>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
